@@ -1,14 +1,15 @@
 """One Egg, One Seriously Upgraded Breakfast.
 
-Writes one plain-text line (<=180 chars) to /output/entry.txt: the smart
-egg upgrade the judge reads. Validates length before writing.
+The entry: one plain-text line (<=180 chars) naming a single smart egg
+technique. Writes it to /output/entry.txt and checks the length first.
 """
 
 from pathlib import Path
 
+# The technique: frozen butter grated over the egg steams into flaky layers.
 LINE = (
-    "Grate frozen butter over the egg before steaming - it steams into "
-    "layers, like a croissant that clucked."
+    "Grate frozen butter over a barely-set egg, lid on - the cold butter "
+    "steams into layers: a croissant that clucked."
 )
 
 OUT = Path("/output/entry.txt")
