@@ -17,6 +17,7 @@ MAX_CHARS = 180
 
 
 def main() -> None:
+    # Collapse whitespace so the written line is exactly one line.
     text = " ".join(LINE.split())
     assert len(text) <= MAX_CHARS, f"line is {len(text)} chars, over {MAX_CHARS}"
     OUT.parent.mkdir(parents=True, exist_ok=True)
