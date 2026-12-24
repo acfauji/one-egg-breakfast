@@ -7,7 +7,7 @@ egg upgrade the judge reads. Validates length before writing.
 from pathlib import Path
 
 LINE = (
-    "Grate frozen butter over the egg before steaming - it bakes into "
+    "Grate frozen butter over the egg before steaming - it steams into "
     "layers, like a croissant that clucked."
 )
 
